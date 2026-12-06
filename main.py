@@ -9,8 +9,8 @@ PAYOFF = "and the first ride home, wind in my face, would feel like getting paid
 
 
 def build_entry() -> str:
-    parts = [OPENING, REASON, PAYOFF]
-    text = "".join(parts)
+    segments = [OPENING, REASON, PAYOFF]
+    text = "".join(segments)
     assert 1 <= len(text) <= 280, f"entry must be 1-280 chars, got {len(text)}"
     return text
 
